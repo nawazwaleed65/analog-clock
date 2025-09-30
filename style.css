@@ -1,0 +1,164 @@
+
+body{
+    min-height: 100vh;
+
+}
+
+.clock{
+    margin: 0 auto;
+    width: 500px;
+    height: 500px;
+    border-radius: 500%;
+    border: 15px solid black;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text{
+    position: absolute;
+    top: 24%;
+    text-transform: uppercase;
+    font-size: 10px;
+    text-align: center;
+}
+.text2{
+    position: absolute;
+    top: 70%;
+    text-transform: uppercase;
+    font-size: 10px;
+}
+
+.second,
+.num{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.second span{
+    position: absolute;
+    transform: rotate(calc(var(--index)*6deg));
+    inset: -12px;
+    text-align: center;
+}
+
+
+.second span:nth-child(5n) p{
+    width: 6px;
+    transform: translateY(1px);
+}
+
+.second span p{
+    display: inline-block;
+    width: 2px;
+    height: 12px;
+    background-color: black;
+}
+
+.num span{
+    position: absolute;
+    transform: rotate(calc(var(--index)*30deg));
+    inset: 6px;
+    text-align: center;
+}
+
+.num span p{
+    font-size: 80px;
+    padding: 0;
+    margin: 0;   
+}
+
+.box{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box .hand{
+    position: absolute;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.box .hand i{
+    display: inline-block;
+    transform-origin: bottom;
+}
+
+.box .hour{
+    width: 330px;
+    height: 330px;
+}
+
+
+.box .hour::before{
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    border-radius: 50%;
+}
+
+
+.box .hour i{
+    width: 8px;
+    height: calc(160px + 50px);
+    background-color: black;
+    border-radius: 10px;
+}
+
+.box .min{
+    width: 400px;
+    height: 400px;
+}
+
+.box .min::before{
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 15px;
+    height: 15px;
+    background-color: white;
+    border-radius: 50%;
+
+}
+
+.box .min i{
+    width: 6px;
+    height: calc(210px + 50px);
+    background-color: black;
+    border-radius: 10px;
+}
+
+.box .sec{
+    width: 400px;
+    height: 400px;
+}
+
+.box .sec::before{
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;
+    height: 10px;
+    background-color: rgb(14, 14, 14);
+    border-radius: 50%;
+
+}
+
+.box .sec i{
+    width: 4px;
+    height: calc(210px + 70px);
+    background-color: black;
+    border-radius: 10px;
+}
